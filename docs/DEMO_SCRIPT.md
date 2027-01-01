@@ -1,9 +1,21 @@
-# 150-second demo script / 现场录屏
-**Important:** Record the actual run. Use the offline mode label unless live mode successfully completes; no fake LLM traces or fabricated customer outcomes.
-- 00:00–00:20: “我们帮助香港餐厅回答一个问题：小红书活动有没有对应的到店消费？”
-- 00:20–00:40: show data/merchant.json and the three fictional samples; show the exact CSV schemas.
-- 00:40–01:05: run `python run_demo.py --mode offline`; explain it's a reproducible functional baseline. If legitimate live SDK test passed, use `--mode live` instead and show real tool-call records.
-- 01:05–01:25: open outputs/campaign_report.html; show 7-day calendar / 3 drafts / unique campaign codes, then the BLOCK safety sample and REVIEW_REQUIRED revised sample.
-- 01:25–02:05: show 100 claim IDs, 32 unique accepted redemptions, HK$3,840 associated net sales, 32% redemption rate. Explain aggregated impressions vs matched codes and deduplication; associated revenue is not incremental revenue.
-- 02:05–02:20: demonstrate the opportunity ranking and `test_feedback_changes_strategy` as a repeatable example of changed inputs producing a changed ordering.
-- 02:20–02:30: show pilot roadmap, the repository, and authorized real data plan.
+# Competition demo walkthrough
+
+The completed English demonstration is 106 seconds. The public repository contains its runnable offline baseline and generated evidence, not the private submission package.
+
+| Time | Demonstration |
+| --- | --- |
+| 0:00–0:16 | Introduce social discovery versus measurable restaurant visits, and the plan → review → track → learn loop. |
+| 0:16–0:34 | Fictional Tsim Sha Tsui restaurant; HK$15 off HK$120; 7-day content calendar and 3 campaign drafts. |
+| 0:34–0:50 | Seeded exaggerated free-offer test is blocked; show actual offline execution trace and human review gate. |
+| 0:50–1:09 | Match anonymous claim IDs with unique transactions; 100 synthetic claims, 32 matched redemptions, HK$3,840 associated net sales. |
+| 1:09–1:28 | Show 32% redemption rate, HK$14.38 cost per redemption and food-theme recommendation. Explain linked sales are not causal lift. |
+| 1:28–1:46 | RichonAgent-inspired architecture, 13 offline tests passed, live SDK adapter not yet tested, merchant validation roadmap. |
+
+## Reproduce
+
+```bash
+python run_demo.py --mode offline
+python -m unittest discover -s tests -v
+```
+
+Open the generated `outputs/campaign_report.html` locally, or inspect the [committed example](../examples/offline/). The console trace and report values are produced by actual Python execution using synthetic data. Do not label the offline baseline as a live model run or claim that real customers redeemed these offers.

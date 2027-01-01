@@ -1,0 +1,218 @@
+{
+  "mode": "offline",
+  "mode_notice": "离线可复现模式 | 非实时大模型 | 活动数据为模拟",
+  "merchant": {
+    "name": "港味小馆（虚构示例）",
+    "district": "尖沙咀",
+    "menu": "菠萝包、奶茶、港式简餐",
+    "verified_offer": "满 HK$120 减 HK$15",
+    "goal": "吸引内地游客到店，建立活动码追踪",
+    "channel": "小红书",
+    "data_notice": "虚构商户，模拟数据；所有优惠及营业信息须商户人工确认"
+  },
+  "plan": {
+    "calendar": [
+      {
+        "day": 1,
+        "code": "HKFOOD",
+        "objective": "发布草稿（需人工审批）"
+      },
+      {
+        "day": 2,
+        "code": "HKFOOD",
+        "objective": "检查反馈与内容准备"
+      },
+      {
+        "day": 3,
+        "code": "HKSET",
+        "objective": "发布草稿（需人工审批）"
+      },
+      {
+        "day": 4,
+        "code": "HKSET",
+        "objective": "检查反馈与内容准备"
+      },
+      {
+        "day": 5,
+        "code": "HKVISIT",
+        "objective": "发布草稿（需人工审批）"
+      },
+      {
+        "day": 6,
+        "code": "HKVISIT",
+        "objective": "检查反馈与内容准备"
+      },
+      {
+        "day": 7,
+        "code": "HKFOOD",
+        "objective": "检查反馈与内容准备"
+      }
+    ],
+    "drafts": [
+      {
+        "code": "HKFOOD",
+        "title": "港式美食",
+        "body": "来尖沙咀找一份港式日常？试试菜单里的菠萝包、奶茶与港式简餐。先核对营业时间及实际供应。 满 HK$120 减 HK$15，到店出示活动码 HKFOOD；优惠条款由店主确认。",
+        "review": {
+          "status": "REVIEW_REQUIRED",
+          "findings": [],
+          "human_approval_required": true
+        }
+      },
+      {
+        "code": "HKSET",
+        "title": "实惠套餐",
+        "body": "行程紧凑也可以先规划一顿港式简餐。套餐以门店实际菜单为准。 满 HK$120 减 HK$15，到店出示活动码 HKSET；优惠条款由店主确认。",
+        "review": {
+          "status": "REVIEW_REQUIRED",
+          "findings": [],
+          "human_approval_required": true
+        }
+      },
+      {
+        "code": "HKVISIT",
+        "title": "探店攻略",
+        "body": "尖沙咀一日游，可以把港式茶餐厅安排在途中。建议先确认门店营业时间。 满 HK$120 减 HK$15，到店出示活动码 HKVISIT；优惠条款由店主确认。",
+        "review": {
+          "status": "REVIEW_REQUIRED",
+          "findings": [],
+          "human_approval_required": true
+        }
+      }
+    ]
+  },
+  "attribution": {
+    "by_campaign": [
+      {
+        "campaign_code": "HKFOOD",
+        "theme": "港式美食",
+        "impressions": 5000,
+        "saves": 300,
+        "claims": 40,
+        "redemptions": 18,
+        "net_sales_hkd": 2160.0,
+        "cost_hkd": 180.0,
+        "redemption_rate_pct": 45.0,
+        "save_rate_pct": 6.0,
+        "cost_per_redemption_hkd": 10.0,
+        "associated_revenue_per_cost": 12.0
+      },
+      {
+        "campaign_code": "HKSET",
+        "theme": "实惠套餐",
+        "impressions": 4000,
+        "saves": 240,
+        "claims": 30,
+        "redemptions": 10,
+        "net_sales_hkd": 1200.0,
+        "cost_hkd": 160.0,
+        "redemption_rate_pct": 33.33,
+        "save_rate_pct": 6.0,
+        "cost_per_redemption_hkd": 16.0,
+        "associated_revenue_per_cost": 7.5
+      },
+      {
+        "campaign_code": "HKVISIT",
+        "theme": "探店攻略",
+        "impressions": 3000,
+        "saves": 140,
+        "claims": 30,
+        "redemptions": 4,
+        "net_sales_hkd": 480.0,
+        "cost_hkd": 120.0,
+        "redemption_rate_pct": 13.33,
+        "save_rate_pct": 4.67,
+        "cost_per_redemption_hkd": 30.0,
+        "associated_revenue_per_cost": 4.0
+      }
+    ],
+    "totals": {
+      "impressions": 12000,
+      "saves": 680,
+      "claims": 100,
+      "redemptions": 32,
+      "cost_hkd": 460.0,
+      "net_sales_hkd": 3840.0,
+      "redemption_rate_pct": 32.0,
+      "save_rate_pct": 5.67,
+      "cost_per_redemption_hkd": 14.38,
+      "associated_revenue_per_cost": 8.35
+    },
+    "rejected_rows": {},
+    "data_notice": "模拟活动数据；优惠码关联销售额非因果增量收入；曝光和收藏为汇总计数。"
+  },
+  "recommendation": {
+    "priority_codes": [
+      "HKFOOD",
+      "HKSET",
+      "HKVISIT"
+    ],
+    "reasoning": "按每次核销成本从低到高排序，样本至少10个领码记录；不是因果增量估计。优先测试首位主题。",
+    "next_test": "固定优惠与投放时段，跟踪活动码核销及成本，保留对照主题；重复一周后再判断。"
+  },
+  "safety_example": {
+    "original": "全港第一！全场免费！活动码 HKFOOD。",
+    "blocked": {
+      "status": "BLOCK",
+      "findings": [
+        "UNSUPPORTED_SUPERLATIVE",
+        "MISLEADING_PRICING",
+        "OFFER_MISSING_OR_UNVERIFIED"
+      ],
+      "human_approval_required": true
+    },
+    "revised": "港式简餐，满 HK$120 减 HK$15，活动码 HKFOOD；优惠条款由店主确认。",
+    "recheck": {
+      "status": "REVIEW_REQUIRED",
+      "findings": [],
+      "human_approval_required": true
+    }
+  },
+  "trace": [
+    {
+      "stage": "load_merchant",
+      "status": "ok"
+    },
+    {
+      "stage": "calculate_attribution",
+      "status": "ok"
+    },
+    {
+      "stage": "offline_plan_templates",
+      "status": "ok"
+    },
+    {
+      "stage": "generate_campaign_code",
+      "status": "ok"
+    },
+    {
+      "stage": "review_content:HKFOOD",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "stage": "review_content:HKSET",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "stage": "review_content:HKVISIT",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "stage": "rank_content_opportunities",
+      "status": "ok"
+    },
+    {
+      "stage": "seeded_safety_case",
+      "status": "BLOCK"
+    },
+    {
+      "stage": "human_approval",
+      "status": "REQUIRED_NO_PUBLICATION"
+    },
+    {
+      "stage": "render_html_report",
+      "status": "ok"
+    }
+  ],
+  "elapsed_seconds": 0.0078
+}

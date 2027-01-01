@@ -1,0 +1,17 @@
+Command: python -m unittest discover -s tests -v
+
+test_bad_schema (test_core.TestCore.test_bad_schema) ... ok
+test_duplicate_claim (test_core.TestCore.test_duplicate_claim) ... ok
+test_duplicate_claim_issuance (test_core.TestCore.test_duplicate_claim_issuance) ... ok
+test_duplicate_transaction (test_core.TestCore.test_duplicate_transaction) ... ok
+test_e2e (test_core.TestCore.test_e2e) ... ok
+test_feedback_changes_strategy (test_core.TestCore.test_feedback_changes_strategy) ... ok
+test_invalid_money (test_core.TestCore.test_invalid_money) ... ok
+test_mismatch (test_core.TestCore.test_mismatch) ... ok
+test_plan (test_core.TestCore.test_plan) ... ok
+test_policy (test_core.TestCore.test_policy) ... ok
+test_rank (test_core.TestCore.test_rank) ... ok
+test_totals (test_core.TestCore.test_totals) ... ok
+test_unknown_claim (test_core.TestCore.test_unknown_claim) ... ok
+Ran 13 tests in 0.023s
+OK
